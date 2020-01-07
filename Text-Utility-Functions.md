@@ -6,9 +6,13 @@ Utility functions that work on text data. These functions are available in **tex
 # Functions
 
 ## **substring**
-
-AmiBroker substring function. Returns a string that is a substring of the text. Implementation of Java substring function in AmiBroker.
-
+AmiBroker substring function. Returns a string that is a substring of the text. Implementation of Java substring function in AmiBroker. For more details see [javadoc](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html#substring-int-int-).
+### Example
+```cpp
+result = substring("smiles", 1, 5);
+// result will be "mile"
+```
+### Parameters
 | Parameter | Type | Description |
 | ------------- | ------------- | ------------- |
 | text  | string | the text to operate on |

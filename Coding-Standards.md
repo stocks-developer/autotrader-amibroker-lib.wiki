@@ -10,5 +10,7 @@ We mostly follow coding standards for Java programming language. More details ar
 
 **The code should be well formatted, easy to read and understand.**
 
+AmiBroker does not have unique package and class names structure, hence there is a high chance of function name collision (when a function with the same name is defined in two or more libraries). Hence always use meaningful prefixes to library functions.
+
 ## Documentation
 We are very strict on the documentation. Detailed documentation must be present in the code as well as on the wiki. Documentation must include examples.

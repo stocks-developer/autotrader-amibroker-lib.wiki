@@ -6,11 +6,6 @@ We hope amibroker users find it helpful. This library is free for use & delivere
 
 AmiBroker libraries are available in AFL files, we will name each file as per following convention. **<pre>%category%-util.afl (Example: text-util.afl)</pre>**
 
-Following libaries are available:
-<ul>
-  <li><b>text-util.afl</b> - Provides various functions to operate on text data</li>
-</ul>
-
 **Usage**
 
 1. Clone or download the repository & copy the AFL files into the **Formulas\Include** directory of your AmiBroker installation. (Example: C:\Program Files\AmiBroker\Formulas\Include)

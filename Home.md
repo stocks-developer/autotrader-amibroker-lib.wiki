@@ -15,3 +15,5 @@ AmiBroker libraries are available in AFL files, we will name each file as per fo
 ```
 3. Use the functions in your code.
 
+**Help**
+Any queries or change requests can be reported to <a href="mailto:help@stocksdeveloper.com">help@stocksdeveloper.com</a>

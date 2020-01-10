@@ -1,4 +1,4 @@
-Utility functions that work on text data. These functions are available in **text-util.afl**. To use these functions, add following line at the top of your afl:
+Utility functions for amibroker that work on text data. These functions are available in **text-util.afl**. To use these functions, add following line at the top of your afl:
 
 ```cpp
 #include <text-util.afl>
@@ -22,7 +22,7 @@ result = strSubstring("smiles", 1, 5);
 ***
 
 ## **strFirstN**
-A function that returns first N characters of a string.
+Amibroker function that returns first N characters of a string.
 ### Example
 ```cpp
 result = strFirstN("abcdef", 2);
@@ -37,7 +37,7 @@ result = strFirstN("abcdef", 2);
 ***
 
 ## **strLastN**
-A function that returns last N characters of a string.
+Amibroker function that returns last N characters of a string.
 ### Example
 ```cpp
 result = strLastN("BANKNIFTY2010932400PE", 2);
@@ -48,3 +48,39 @@ result = strLastN("BANKNIFTY2010932400PE", 2);
 | ------------- | ------------- | ------------- |
 | text  | string | the text to operate on |
 | n  | integer | number of characters |
+
+***
+
+## **strEquals**
+Amibroker function to find whether two strings are equal (case-sensitive).
+### Example
+```cpp
+result = strEquals("Apple", "Orange");
+// result will be false or zero
+
+result = strEquals("Apple", "Apple");
+// result will be true or one
+```
+### Parameters
+| Parameter | Type | Description |
+| ------------- | ------------- | ------------- |
+| a  | string | the first string to compare |
+| b  | string | the first string to compare |
+
+***
+
+## **strEqualsIgnoreCase**
+Amibroker function to find whether two strings are equal (case-insensitive).
+### Example
+```cpp
+result = strEqualsIgnoreCase("Apple", "Orange");
+// result will be false or zero
+
+result = strEqualsIgnoreCase("APPLE", "apple");
+// result will be true or one
+```
+### Parameters
+| Parameter | Type | Description |
+| ------------- | ------------- | ------------- |
+| a  | string | the first string to compare |
+| b  | string | the first string to compare |

@@ -84,3 +84,39 @@ result = strEqualsIgnoreCase("APPLE", "apple");
 | ------------- | ------------- | ------------- |
 | a  | string | the first string to compare |
 | b  | string | the first string to compare |
+
+***
+
+## **strStartsWith**
+Amibroker function to find whether a string starts with specified prefix.
+### Example
+```cpp
+result = strStartsWith("Apple", "Ora");
+// result will be false or zero
+
+result = strStartsWith("Apple", "App");
+// result will be true or one
+```
+### Parameters
+| Parameter | Type | Description |
+| ------------- | ------------- | ------------- |
+| text  | string | the string to check |
+| prefix  | string | the prefix |
+
+***
+
+## **strEndsWith**
+Amibroker function to find whether a string ends with specified suffix.
+### Example
+```cpp
+result = strEndsWith("Apple", "ilk");
+// result will be false or zero
+
+result = strEndsWith("Apple", "ple");
+// result will be true or one
+```
+### Parameters
+| Parameter | Type | Description |
+| ------------- | ------------- | ------------- |
+| text  | string | the string to check |
+| suffix  | string | the suffix |

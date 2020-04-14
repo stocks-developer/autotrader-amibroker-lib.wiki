@@ -82,3 +82,34 @@ _TRACE("Result [row = 2, column = 1] = " + result);
 
 ***
 
+## **fileReadCsvColumnByRowId**
+Amibroker function to read column value from a CSV file by identifying row by the given row id (value of the first column). Returns column value if found otherwise blank.
+### Example
+
+**Sample file (C:\Users\user\Desktop\data.csv)**
+```csv
+Buggati,Chiron,La Voiture Noire,Divo
+Ferrari,F8 Tributo,812 Superfast,Portofino
+McLaren,Senna,Speedtail,Elva
+```
+
+```cpp
+result = fileReadCsvColumnByRowId("C:\\Users\\mhatr\\Desktop\\data.txt", "Buggati", 2);
+_TRACE("Result [row id = Buggati, column = 2] = " + result);
+result = fileReadCsvColumnByRowId("C:\\Users\\mhatr\\Desktop\\data.txt", "Ferrari", 3);
+_TRACE("Result [row id = Ferrari, column = 3] = " + result);
+result = fileReadCsvColumnByRowId("C:\\Users\\mhatr\\Desktop\\data.txt", "McLaren", 4);
+_TRACE("Result [row id = McLaren, column = 4] = " + result);
+
+// *** Output ***
+// Result [row id = Buggati, column = 2] = Chiron
+// Result [row id = Ferrari, column = 3] = 812 Superfast
+// Result [row id = McLaren, column = 4] = Elva	
+
+```
+### Parameters
+| Parameter | Type | Description |
+| ------------- | ------------- | ------------- |
+| filePath  | string | path of the file |
+| rowId  | string | row id (value of the first column in the row) |
+| columnIndex  | string | column index |

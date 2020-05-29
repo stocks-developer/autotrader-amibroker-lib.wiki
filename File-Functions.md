@@ -94,11 +94,11 @@ McLaren,Senna,Speedtail,Elva
 ```
 
 ```cpp
-result = fileReadCsvColumnByRowId("C:\\Users\\mhatr\\Desktop\\data.txt", "Buggati", 2);
+result = fileReadCsvColumnByRowId("C:\\Users\\mhatr\\Desktop\\data.txt", "Buggati", 1, 2);
 _TRACE("Result [row id = Buggati, column = 2] = " + result);
-result = fileReadCsvColumnByRowId("C:\\Users\\mhatr\\Desktop\\data.txt", "Ferrari", 3);
+result = fileReadCsvColumnByRowId("C:\\Users\\mhatr\\Desktop\\data.txt", "Ferrari", 1, 3);
 _TRACE("Result [row id = Ferrari, column = 3] = " + result);
-result = fileReadCsvColumnByRowId("C:\\Users\\mhatr\\Desktop\\data.txt", "McLaren", 4);
+result = fileReadCsvColumnByRowId("C:\\Users\\mhatr\\Desktop\\data.txt", "McLaren", 1, 4);
 _TRACE("Result [row id = McLaren, column = 4] = " + result);
 
 // *** Output ***
@@ -110,6 +110,7 @@ _TRACE("Result [row id = McLaren, column = 4] = " + result);
 ### Parameters
 | Parameter | Type | Description |
 | ------------- | ------------- | ------------- |
-| filePath  | string | path of the file |
-| rowId  | string | row id (value of the first column in the row) |
-| columnIndex  | string | column index |
+| filePath | string | path of the file |
+| rowId | string | row id (value of the row id index column in the row) |
+| rowIdColumnIndex | string | index of the column which is to be treated as row id |
+| columnIndex | string | column index |

@@ -1,5 +1,13 @@
 Welcome to the amibroker-library wiki!
 
+## Index
+* Library
+  * [Text Utilities](https://github.com/Pritesh-Mhatre/amibroker-library/wiki/Text-Functions)
+  * [File Utilities](https://github.com/Pritesh-Mhatre/amibroker-library/wiki/File-Functions)
+  * [Miscellaneous Utilites](https://github.com/Pritesh-Mhatre/amibroker-library/wiki/Miscellaneous-Functions)
+* [Coding Standards](https://github.com/Pritesh-Mhatre/amibroker-library/wiki/Coding-Standards)
+
+## Introduction
 AmiBroker is a widely used tool by traders for doing analysis and writing trading strategies. However many users are new to programming and find it difficult initially to start coding. Also what we observed is that the built-in functions provided by AmiBroker are not sufficient in many cases. Hence there is a need to have a library which provides implementation of commonly used features.
 
 We hope amibroker users find it helpful. This library is free for use & delivered under GNU General Public License.

@@ -4,6 +4,7 @@ Welcome to the amibroker-library wiki!
 * Library
   * [Text Utilities](https://github.com/Pritesh-Mhatre/amibroker-library/wiki/Text-Functions)
   * [File Utilities](https://github.com/Pritesh-Mhatre/amibroker-library/wiki/File-Functions)
+  * [Logging Utilites](https://github.com/Pritesh-Mhatre/amibroker-library/wiki/Logging-Functions)
   * [Miscellaneous Utilites](https://github.com/Pritesh-Mhatre/amibroker-library/wiki/Miscellaneous-Functions)
 * [Coding Standards](https://github.com/Pritesh-Mhatre/amibroker-library/wiki/Coding-Standards)
 

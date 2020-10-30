@@ -26,4 +26,4 @@ AmiBroker libraries are available in AFL files, we will name each file as per fo
 
 **Help**
 
-Any queries or change requests can be reported to <a href="mailto:help@stocksdeveloper.com">help@stocksdeveloper.com</a>
+Any queries or change requests can be reported to <a href="mailto:help@stocksdeveloper.com">help@stocksdeveloper.in</a>

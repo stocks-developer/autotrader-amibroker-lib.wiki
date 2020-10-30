@@ -8,6 +8,8 @@ It is an open source logging library for AmiBroker. It has following features:
 * Automatically creates a separate logging file for each day
 * Finally there is also a provision to enable/disable logs
 
+![AmiBroker Logging Library Parameters](https://stocksdeveloper.in/wp-content/uploads/2020/10/amibroker-logging-library-params.png)
+
 These functions are available in **logs-util.afl**. To use these functions, add following line at the top of your afl:
 ```cpp
 #include <logs-util.afl>

@@ -11,6 +11,7 @@ It is an open source logging library for AmiBroker. It has following features:
 ![AmiBroker Logging Library Parameters](https://stocksdeveloper.in/wp-content/uploads/2020/10/amibroker-logging-library-params.png)
 
 The default logging path is: **C:\Program Files\AmiBroker\Logs**.
+
 **Note:** If the framework experiences any errors due to file permission issues, then it will stop logging.
 
 These functions are available in **logs-util.afl**. To use these functions, add following line at the top of your afl:

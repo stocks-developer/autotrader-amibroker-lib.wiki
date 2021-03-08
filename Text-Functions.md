@@ -120,3 +120,23 @@ result = strEndsWith("Apple", "ple");
 | ------------- | ------------- | ------------- |
 | text  | string | the string to check |
 | suffix  | string | the suffix |
+
+***
+
+## **strIsEmpty**
+Amibroker function to find whether a string is empty or not. It a string contains only whitespaces, then it is considered as an empty string.
+### Example
+```cpp
+result = strIsEmpty("Apple");
+// result will be false or zero
+
+result = strIsEmpty("");
+// result will be true or one
+
+result = strIsEmpty("   ");
+// result will be true or one
+```
+### Parameters
+| Parameter | Type | Description |
+| ------------- | ------------- | ------------- |
+| text  | string | the string to check |

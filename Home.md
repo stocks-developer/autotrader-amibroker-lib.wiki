@@ -2,11 +2,11 @@ Welcome to the amibroker-library wiki!
 
 ## Index
 * Library
-  * [Text Utilities](https://github.com/Pritesh-Mhatre/amibroker-library/wiki/Text-Functions)
-  * [File Utilities](https://github.com/Pritesh-Mhatre/amibroker-library/wiki/File-Functions)
-  * [Logging Utilites](https://github.com/Pritesh-Mhatre/amibroker-library/wiki/Logging-Functions)
-  * [Miscellaneous Utilites](https://github.com/Pritesh-Mhatre/amibroker-library/wiki/Miscellaneous-Functions)
-* [Coding Standards](https://github.com/Pritesh-Mhatre/amibroker-library/wiki/Coding-Standards)
+  * [Text Utilities](https://github.com/stocks-developer/autotrader-amibroker-lib/wiki/Text-Functions)
+  * [File Utilities](https://github.com/stocks-developer/autotrader-amibroker-lib/wiki/File-Functions)
+  * [Logging Utilites](https://github.com/stocks-developer/autotrader-amibroker-lib/wiki/Logging-Functions)
+  * [Miscellaneous Utilites](https://github.com/stocks-developer/autotrader-amibroker-lib/wiki/Miscellaneous-Functions)
+* [Coding Standards](https://github.com/stocks-developer/autotrader-amibroker-lib/wiki/Coding-Standards)
 
 ## Introduction
 AmiBroker is a widely used tool by traders for doing analysis and writing trading strategies. However many users are new to programming and find it difficult initially to start coding. Also what we observed is that the built-in functions provided by AmiBroker are not sufficient in many cases. Hence there is a need to have a library which provides implementation of commonly used features.
@@ -17,7 +17,7 @@ AmiBroker libraries are available in AFL files, we will name each file as per fo
 
 **Usage**
 
-1. Clone or [download](https://github.com/Pritesh-Mhatre/amibroker-library/archive/master.zip) the repository & copy the AFL files into the **Formulas\Include** directory of your AmiBroker installation. (Example: C:\Program Files\AmiBroker\Formulas\Include)
+1. Clone or [download](https://github.com/stocks-developer/autotrader-amibroker-lib/archive/refs/heads/master.zip) the repository & copy the AFL files into the **Formulas\Include** directory of your AmiBroker installation. (Example: C:\Program Files\AmiBroker\Formulas\Include)
 2. Include these files at the top of your afl. 
 ```cpp
 #include <text-util.afl>
